@@ -15,7 +15,7 @@ A feedback element you put next to an AI answer or a key step in a product flow.
 - One `<script>` tag or `npm install @user-reactions/widget`
 - Web Component, no dependencies, under 8 kB
 - No cookies, no storage, no tracking; never breaks the host page
-- English, Finnish and Swedish
+- Built-in English, Finnish, Swedish, German, Spanish, French and Portuguese
 
 The widget is open source. I'm also building the ingestion API and the analytics platform behind it, in a private repo.
 
