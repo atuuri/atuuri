@@ -1,4 +1,6 @@
-### Hi 👋
+### Antti Tuuri
+
+[LinkedIn](https://www.linkedin.com/in/antti-tuuri-00a8441a)
 
 I work on products, and I build some of them myself: I write the spec and the acceptance criteria, then ship the code with [Claude Code](https://claude.com/claude-code).
 
@@ -15,6 +17,8 @@ A feedback element you put next to an AI answer or a key step in a product flow.
 - No cookies, no storage, no tracking; never breaks the host page
 - English, Finnish and Swedish
 
+The widget is open source. I'm also building the ingestion API and the analytics platform behind it, in a private repo.
+
 [Repo](https://github.com/atuuri/user-reactions-widget) · [npm](https://www.npmjs.com/package/@user-reactions/widget) · [Spec](https://github.com/atuuri/user-reactions-widget/blob/main/docs/widget.md) · [Changelog](https://github.com/atuuri/user-reactions-widget/blob/main/CHANGELOG.md)
 
 <!--
@@ -22,6 +26,3 @@ A feedback element you put next to an AI answer or a key step in a product flow.
 Add when ready: one line on what it is, one on why, then links (site, repo).
 -->
 
-## How I work
-
-Spec first, small milestones, each with acceptance criteria and tests. The [widget spec](https://github.com/atuuri/user-reactions-widget/blob/main/docs/widget.md) is a good example of what I hand over before any code is written.
