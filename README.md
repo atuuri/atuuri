@@ -2,7 +2,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/antti-tuuri-00a8441a)
 
-I work on products, and I build some of them myself: I write the spec and the acceptance criteria, then ship the code with [Claude Code](https://claude.com/claude-code).
+I work in technology product management, and I build some products myself too.
 
 ## What I'm building
 
