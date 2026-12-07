@@ -21,8 +21,10 @@ The widget is open source. I'm also building the ingestion API and the analytics
 
 [Repo](https://github.com/atuuri/user-reactions-widget) · [npm](https://www.npmjs.com/package/@user-reactions/widget) · [Spec](https://github.com/atuuri/user-reactions-widget/blob/main/docs/widget.md) · [Changelog](https://github.com/atuuri/user-reactions-widget/blob/main/CHANGELOG.md)
 
-<!--
-### Apollo Live Feed
-Add when ready: one line on what it is, one on why, then links (site, repo).
--->
+### [Apollo Live Feed](https://apollolivefeed.com)
 
+The Apollo program, from Kennedy's challenge on 25 May 1961 to the Apollo 11 splashdown on 24 July 1969, replayed as a live text feed. The whole run plays in one week and starts again every Monday 00:00 UTC, so everyone sees the same moment.
+
+It is also a testbed: an experiment in AI-assisted development, written with Claude Code from a spec, and a real site that gives user-reactions live test data.
+
+[Website](https://apollolivefeed.com) · [Repo](https://github.com/atuuri/apollo-livefeed)
